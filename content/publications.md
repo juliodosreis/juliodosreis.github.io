@@ -589,7 +589,7 @@ Evaluating Player Experience of Need Satisfaction. In Proceedings of the 28th In
 
 ### 2026
 
-- **DOS REIS, J. C.** 2026. Agentic Learning Ecosystem for Open, Negotiated, and Accountable Education. In 7th International Workshop on Agents for Societal Impact collocated with the 25th International Conference on Autonomous Agents and Multiagent Systems (AAMAS’26), Paphos, Cyprus (to be published)
+- **DOS REIS, J. C.** 2026. [Agentic Learning Ecosystem for Open, Negotiated, and Accountable Education.](https://panosd.eu/asi2026/Papers/ASI2026_paper_12.pdf) In 7th International Workshop on Agents for Societal Impact collocated with the 25th International Conference on Autonomous Agents and Multiagent Systems (AAMAS’26), Paphos, Cyprus.
 
 
 ### 2025
