@@ -50,6 +50,8 @@ Personalization in Conversational Agents. IC/UNICAMP. Supervision with Prof. Mar
 
 - José Ernesto Stelzer Monar. Under definition. IC/UNICAMP
 
+- Julio Vinicius Amaral Oliveira. Under definition. IC/UNICAMP
+
 
 ### Undergraduate Students
 
@@ -143,7 +145,7 @@ Personalization in Conversational Agents. IC/UNICAMP. Supervision with Prof. Mar
 
 - Gabriel Castilho Mazzeu. 2026. [SocialQuizzles: Gamifying Collaborative Online Quiz Solving.](https://www.ic.unicamp.br/~reltech/PFG/2026/PFG-26-09.pdf) Bachelor Final Project. IC-PFG-26-09.  IC/UNICAMP
 
-- Bruno Amaral Teixeira de Freitas. 2025. Strive: Orquestração de cobranças coletivas via pagamentos instantâneos. Bachelor Final Project. IC-PFG-25-49.  IC/UNICAMP
+- Bruno Amaral Teixeira de Freitas. 2025. [Strive: Orquestração de cobranças coletivas via pagamentos instantâneos.](https://www.ic.unicamp.br/~reltech/PFG/2025/PFG-25-49.pdf) Bachelor Final Project. IC-PFG-25-49.  IC/UNICAMP
 
 - Tiago Feliciano Gomes. 2025. [Moderando Conteúdo Textual via Sistema Multiagentes com Modelos de Linguagem.](https://www.ic.unicamp.br/~reltech/PFG/2025/PFG-25-03.pdf) Bachelor Final Project. IC-PFG-25-03.  IC/UNICAMP
 
@@ -155,15 +157,15 @@ Personalization in Conversational Agents. IC/UNICAMP. Supervision with Prof. Mar
 
 - Enrico Delbuono. 2023. [Transcrição Automática de Vídeos para Textos em Linguagem Natural](https://www.ic.unicamp.br/~reltech/PFG/2023/PFG-23-54.pdf). Bachelor Final Project. IC-PFG-23-54.  IC/UNICAMP
 
-- Arthur Cemin Baia. 2023. Treinamento de Modelos Generativos Multilíngues: Aplicação em Sistemas de Perguntas e Respostas. Bachelor Final Project. IC-PFG-23-53.  IC/UNICAMP
+- Arthur Cemin Baia. 2023. [Treinamento de Modelos Generativos Multilíngues: Aplicação em Sistemas de Perguntas e Respostas.](https://www.ic.unicamp.br/~reltech/PFG/2023/PFG-23-53.pdf) Bachelor Final Project. IC-PFG-23-53.  IC/UNICAMP
 
 - Gabriely da Cruz Camilo. 2023. [Design de uma Plataforma de Autoestudo](https://drive.google.com/file/d/1gP5PDnrRAjl_ve51Pz65FYUBCvqFQEwK/view?usp=sharing). Bachelor Final Project. IMEEC/UNICAMP
 
-- Thiago Pinheiro. 2023. [Geração de triplas RDF com base em Textos Clínicos](https://www.ic.unicamp.br/~reltech/PFG/2023/PFG-23-03.pdf). Bachelor Final Project. IC-PFG-23-03.  IC/UNICAMP
+- Thiago Luna Pinheiro. 2023. [Geração de triplas RDF com base em Textos Clínicos](https://www.ic.unicamp.br/~reltech/PFG/2023/PFG-23-03.pdf). Bachelor Final Project. IC-PFG-23-03.  IC/UNICAMP
 
-- Renan H. Bastos. 2023. Geração Automática de alternativas em Linguagem Natural para Questões. Bachelor Final Project. IC-PFG-23-05.  IC/UNICAMP
+- Renan H. Bastos. 2023. [Geração Automática de alternativas em Linguagem Natural para Questões.](https://www.ic.unicamp.br/~reltech/PFG/2023/PFG-23-05.pdf) Bachelor Final Project. IC-PFG-23-05.  IC/UNICAMP
 
-- Gabriel de F. Garcia. 2023. Design de uma Aplicação Interativa para Captura de Informação Clínica. Bachelor Final Project. IC-PFG-23-04.  IC/UNICAMP
+- Gabriel de F. Garcia. 2023. [Design de uma Aplicação Interativa para Captura de Informação Clínica.](https://www.ic.unicamp.br/~reltech/PFG/2023/PFG-23-04.pdf) Bachelor Final Project. IC-PFG-23-04.  IC/UNICAMP
 
 - Caio Henrique Pardal Dos Santos. 2022. [Concepção e implementação de um wizard para análise de grafos de conhecimentos temporais](https://www.ic.unicamp.br/~reltech/PFG/2022/PFG-22-22.pdf). Bachelor Final Project. IC-PFG-22-22.  IC/UNICAMP
 
