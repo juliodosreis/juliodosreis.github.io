@@ -12,9 +12,9 @@ date: 2026-01-12
 
 - [A Multi-Agent LLM-based Approach to Personalized Generation of Learning Activities](https://bv.fapesp.br/pt/auxilios/118872/uma-abordagem-multiagentes-baseada-em-llms-para-geracao-personalizada-de-atividades-avaliativas-de-a/). FAPESP Research grant. PI
 
-- Automated Generation of Multiple-Choice Questions in the Portuguese Language. CNPq Universal. PI
-
 - Customization of Automated Generation of Multiple-Choice Questions in the Portuguese Language. CNPq Research Productivity Grant. PI
+
+- Automated Generation of Multiple-Choice Questions in the Portuguese Language. CNPq Universal. PI
 
 - Construction and Use of Knowledge Bases in Automated Question and Answer Systems. Industry Project in partnership with GoBots Intelligent Solutions Ltda. PI
 
