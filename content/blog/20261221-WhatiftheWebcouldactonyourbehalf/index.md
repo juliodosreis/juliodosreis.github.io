@@ -1,6 +1,6 @@
 ---
 title: "What If the Web Could Act on Your Behalf?"
-summary: "What If the Web Could Act on Your Behalf?"
+summary: "How intelligent agents could transform the Web and human autonomy."
 date: 2026-12-21
 
 # Featured image
@@ -13,7 +13,7 @@ authors:
 
 tags:
   - Web of Open Agents
-  - Digital Economy
+  - Agentic Economy
 ---
 
 *Imagine a future in which interacting with the Web is no longer primarily about searching, clicking, comparing, and navigating websites, but about expressing what you want to achieve.*
