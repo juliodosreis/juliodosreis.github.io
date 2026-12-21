@@ -6,6 +6,8 @@ date: 2026-01-12
 
 - [Application of Large Language Models for online monitoring of industrial processes](https://aaiims-unicamp.github.io/). Industry Project in partnership with Petrobras S. A.  PI
 
+- [Trusted Ecosystem for Interoperable Agents](https://https://teia.ic.unicamp.br/). PI
+
 - [H.IAAC: Hub for Artificial Intelligence and Cognitive Architecture](https://hiaac.unicamp.br/en/nas/). Coordinator of the Startup Acceleration Center
 
 - [A Multi-Agent LLM-based Approach to Personalized Generation of Learning Activities](https://bv.fapesp.br/pt/auxilios/118872/uma-abordagem-multiagentes-baseada-em-llms-para-geracao-personalizada-de-atividades-avaliativas-de-a/). FAPESP Research grant. PI
