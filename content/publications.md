@@ -8,9 +8,11 @@ date: 2026-01-12
 
 ### 2026
 
-- REGINO, A. G.; BONACIN, R.; **DOS REIS, J. C.** 2026. A Framework to Restore Semantically Affected Links in LOD Datasets. Transactions on Graph Data and Knowledge (TGDK). ISSN 2942-7517. Vol. 4 (3).
-
 - OLIVEIRA, R.; HERNANDEZ, A.; GARBIN, M. **DOS REIS, J. C.**; AZEVEDO, R. 2026. [Automatic Question Generation with Large Language Models: A Survey](https://dl.acm.org/doi/10.1145/3832773). ACM Computing Surveys. ISSN: 0360-0300.
+
+- REGINO, A. G.; BONACIN, R.; **DOS REIS, J. C.** 2026. [A Framework to Restore Semantically Affected Links in LOD Datasets.](doi.org/10.4230/TGDK.4.3.4) Transactions on Graph Data and Knowledge (TGDK). ISSN 2942-7517. Vol. 4 (3).
+
+- REGINO, A. G.; **DOS REIS, J. C.** 2026. [Exploring Large Language Models for Generating RDF Triples from NL texts: Findings in the e-commerce domain.](https://journals-sol.sbc.org.br/index.php/jbcs/article/view/6951) Journal of the Brazilian Computer Society, 32(1), pp. 2519–2543.
 
 - ROSSANEZ, A.; TORRES, R. S.; **DOS REIS, J. C.** 2026. [Knowledge Graph Centrality Measurements: A Comparative Study](https://doi.org/10.1007/s42979-026-05132-z). SN Computer Science (SNCS). Vol (7), 613. ISSN: 2662-995X.
 
@@ -150,11 +152,11 @@ date: 2026-01-12
 
 ## Book Chapters
 
-### 2026
+### 2027
 
-- REGINO, A. G.; SHIMIZU, G. Y.; ZAGATTI, F. R.; LOPES, F. L.; BONACIN, R.; **DOS REIS, J. C.**; CIFERRI, C. D. A. 2026. A Comparative Study of Regression Models for Price Prediction in Automotive E-commerce. In Communications in Computer and Information Science Springer (to be published).
+- REGINO, A. G.; SHIMIZU, G. Y.; ZAGATTI, F. R.; LOPES, F. L.; BONACIN, R.; **DOS REIS, J. C.**; CIFERRI, C. D. A. 2027. A Comparative Study of Regression Models for Price Prediction in Automotive E-commerce. In Communications in Computer and Information Science Springer (to be published).
 
-- OLIVERA, R. V. C.; SOUZA, A. M.; **DOS REIS, J. C.** 2026. Enhancing Dense Retrieval Robustness via Grounded Multi-Query Expansion: Extensive Assessment of the RFG Framework. In Communications in Computer and Information Science Springer (to be published).
+- OLIVERA, R. V. C.; SOUZA, A. M.; **DOS REIS, J. C.** 2027. Enhancing Dense Retrieval Robustness via Grounded Multi-Query Expansion: Extensive Assessment of the RFG Framework. In Communications in Computer and Information Science Springer (to be published).
 
 ### 2025
 
@@ -206,6 +208,20 @@ date: 2026-01-12
 
 ## Full Articles in Conference’s Proceedings
 
+### 2027
+
+- MAZZEU, G. C.; VIRIATO, P.; SILVA, E.; **DOS REIS, J. C.** 2027. Generative AI-Powered Gamification for Collaborative Quiz and Puzzle Solving. In Proceedings of the 8th International Conference on Advances in Education and Information Technology. Osaka, Japan (to appear)
+
+- DOMINGUES, F.; REGINO, A. G.; **DOS REIS, J. C.** 2027. Generating Brazilian Multiple-Choice Questionnaires with Compact and Edge-Deployable Language Models. In Proceedings of the  8th International Conference on Advances in Education and Information Technology. Osaka, Japan (to appear)
+
+- DOMINGUES, F.; SOTELO, V. C.; REGINO, A. G.; SILVA, E.; OLIVEIRA, R. M.; BONACIN, R.; **DOS REIS, J. C.** 2027. JUDGE-MCQ: A Framework to Automatically Evaluate the Quality of Multiple-Choice Question Generation. In Proceedings of the 8th International Conference on Advances in Education and Information Technology. Osaka, Japan (to appear)
+
+-  VIRIATO, P.; REGINO, A. G.; **DOS REIS, J. C.** 2027. From Educational Text to Auditable Concepts: A Hybrid Lexical and LLM-Based Concept Extraction Method. In Proceedings of the  8th International Conference on Advances in Education and Information Technology. Osaka, Japan (to appear)
+
+- OLIVEIRA, R. M.; REGINO, A. G.; AZEVEDO, R. J.; **DOS REIS, J. C.** 2027. Automatic Difficult Multiple-Choice Question Generation: A Multi-Agent Approach. In Proceedings of the  8th International Conference on Advances in Education and Information Technology. Osaka, Japan (to appear)
+
+- TESSLER, J.; SILVA, E.; **DOS REIS, J. C.** 2027. Generating Challenges via LLMs to Encourage Learning by Teaching Scenarios. In Proceedings of the  8th International Conference on Advances in Education and Information Technology. Osaka, Japan (to appear)
+
 ### 2026
 
 - SOUZA, E.; OLIVEIRA, E. C.; CARVALHO, C.; REGINO, A. G.; **DOS REIS, J. C.** 2026. Forget Chunks: Explainable Retrieval via Normative Knowledge Graphs. In Proceedings of the 18th International Joint Conference on Knowledge Discovery, Knowledge Engineering and Knowledge Management (IC3K). 18th International Conference on Knowledge Discovery and Information Retrieval (KDIR’26). Angers, France.
@@ -222,17 +238,17 @@ date: 2026-01-12
 
 - BENEVIDES, F. L.; MONAR, J. E. S.; **DOS REIS, J. C.** 2026. Sponsored Discovery Mechanism for the Web of Open Agents. In the Proceedings of the 2nd International Conference on Agentic and Generative Techniques in Intelligent Computational Systems (AGENTICS’26). Part of the 18th International Joint Conference on Computational Intelligence (IJCCI’25). Angers, France.
 
-- CHICO, V. J. S.; REGINO, A. G.; **DOS REIS, J. C.** 2026. PoRTA: A Benchmark for Semantic Alignment Between RDF Triples and Portuguese Natural Language. In Proceedings of the 18th International Joint Conference on Knowledge Discovery, Knowledge Engineering and Knowledge Management (IC3K). 18th International Conference on Knowledge Engineering and Ontology Development (KEOD’26). Angers, France.
+- CHICO, V. J. S.; REGINO, A. G.; **DOS REIS, J. C.** 2026. [PoRTA: A Benchmark for Semantic Alignment Between RDF Triples and Portuguese Natural Language.](https://www.scitepress.org/Link.aspx?doi=10.5220/0015309700004985) In Proceedings of the 18th International Joint Conference on Knowledge Discovery, Knowledge Engineering and Knowledge Management (IC3K). 18th International Conference on Knowledge Engineering and Ontology Development (KEOD’26). Angers, France.
 
-- CHICO, V. J. S.; REGINO, A. G.; **DOS REIS, J. C.** 2026. Grammar Bias: Neurosymbolic Embeddings for Directionally Robust KG-RAG. In the proceedings of the 3rd International Workshop on Retrieval-Augmented Generation Enabled by Knowledge Graphs ([RAGE-KG'26](https://2026.rage-kg.org/)). Co-located with the The 25th International Semantic Web Conference (ISWC'26). Bari, Italy
+- CHICO, V. J. S.; REGINO, A. G.; **DOS REIS, J. C.** 2026. [Grammar Bias: Neurosymbolic Embeddings for Directionally Robust KG-RAG.](https://ceur-ws.org/Vol-4312/paper29.pdf) In the proceedings of the 3rd International Workshop on Retrieval-Augmented Generation Enabled by Knowledge Graphs ([RAGE-KG'26](https://2026.rage-kg.org/)). Co-located with the The 25th International Semantic Web Conference (ISWC'26). Bari, Italy
 
 - RODRIGUES, M. E.; DE SOUZA, A. M.; **DOS REIS, J. C.** 2026. On the Limits of Triple-Only Retrieval for GraphRAG: Evidence from Zero-Shot Ontology-Guided Exploration. In Proceedings of the 18th International Joint Conference on Knowledge Discovery, Knowledge Engineering and Knowledge Management (IC3K). 18th International Conference on Knowledge Discovery and Information Retrieval (KDIR’26). Angers, France.
 
 - NABARRO, C. B. M.; REGINO, A. G.; **DOS REIS, J. C.**;  BONACIN, R. 2026.  Uma Abordagem Baseada em Inteligência Artificial Generativa, PBL e Metodologias Ágeis para o Ensino de Modelagem de Sistemas. XXXVII Simpósio Brasileiro de Informática na Educação (SBIE 2026). Congresso Brasileiro de Informática na Educação (CBIE'26). Goiânia, Brazil. [In Portuguese]
 
-- BANDEIRA, L. T.; ROCHA, D. A.; SILVA, E.; **DOS REIS, J. C.** 2026. Stagent: A Finite-State Machine Architecture for Traceable LLM Agents. In XX Workshop-School on Agents, Environments, and Applications (WESAAC'26). SBC. Cuiabá, Brazil.  
+- BANDEIRA, L. T.; ROCHA, D. A.; SILVA, E.; **DOS REIS, J. C.** 2026. [Stagent: A Finite-State Machine Architecture for Traceable LLM Agents.](https://sol.sbc.org.br/index.php/wesaac/article/view/45240) In XX Workshop-School on Agents, Environments, and Applications (WESAAC'26). SBC. Cuiabá, Brazil.  
 
-- POLASTRI, P. C.; LINHALIS. F.; **DOS REIS, J. C.** 2026. Assessing Graduate Students' Perceptions in Exploring Generative AI for Scientific Writing. In Brazilian Computer Society Congress (CSBC'26). 7º Workshop sobre as Implicações da Computação na Sociedade (WICS). Gramado, Brazil. (to be published)
+- POLASTRI, P. C.; LINHALIS. F.; **DOS REIS, J. C.** 2026. [Assessing Graduate Students' Perceptions in Exploring Generative AI for Scientific Writing.](https://sol.sbc.org.br/index.php/wics/article/view/43200) In Brazilian Computer Society Congress (CSBC'26). 7º Workshop sobre as Implicações da Computação na Sociedade (WICS). Gramado, Brazil. (to be published)
 
 - MOURA, E. M. M.; SANTOS, G. C.; ANDRADE, R. L. S.; GUIMARÃES, M.; **DOS REIS, J. C.** 2026. Reinterpretação Contemporânea da Tartaruga LOGO: Desenvolvimento de um protótipo educacional. In Brazilian Computer Society Congress (CSBC'26). 2º Workshop sobre Inovação, Desenvolvimento, Educação, Inclusão com Ações Maker (IDEIA). Gramado, Brazil. [In Portuguese] (to be published)
 
@@ -242,16 +258,16 @@ date: 2026-01-12
 
 -  SILVA, F. S.; SOARES, J. L.; NETO, S. F. G.; **DOS REIS, J. C.**; REIS, M. S. 2026. ARARA: A LLM-based Multi-Agent Development Framework for Conversational Recommender Systems. In 14th International Workshop on Engineering Multi-Agent Systems (EMAS 2026) collocated with the 25th International Conference on Autonomous Agents and Multiagent Systems (AAMAS’26), Paphos, Cyprus (to be published)
 
-- FLEXA, R. G.; MOHAMED, A. H.; SANTOS, F.; VILLAS, L. A.; **DOS REIS, J. C.** 2026. Bridging Reflective and Semantic Memory for Lifelong Learning in LLM-based Agents. In 14th International Workshop on Engineering Multi-Agent Systems (EMAS 2026) collocated with the 25th International Conference on Autonomous Agents and Multiagent Systems (AAMAS’26), Paphos, Cyprus (to be published)
+- FLEXA, R. G.; MOHAMED, A. H.; SANTOS, F.; VILLAS, L. A.; **DOS REIS, J. C.** 2026. Bridging Reflective and Semantic Memory for Lifelong Learning in LLM-based Agents. In Proceedings of the 14th International Workshop on Engineering Multi-Agent Systems (EMAS 2026) collocated with the 25th International Conference on Autonomous Agents and Multiagent Systems (AAMAS’26), Paphos, Cyprus (to be published)
 
-- SOUZA, E.; REGINO, A. G.; **DOS REIS, J. C.** 2026. NORKE: A Framework for Normative Rule-Centric Knowledge Graph Construction using Language Models. In 7th International Workshop on Knowledge Graph Construction collocated with 23rd European Semantic Web Conference (ESWC’26), Dubrovnik, Croatia (to be published)
+- SOUZA, E.; REGINO, A. G.; **DOS REIS, J. C.** 2026. [NORKE: A Framework for Normative Rule-Centric Knowledge Graph Construction using Language Models.](https://openreview.net/pdf?id=7bK5jzeH4H) In Proceedings of the 7th International Workshop on Knowledge Graph Construction collocated with 23rd European Semantic Web Conference (ESWC’26), Dubrovnik, Croatia (to be published)
 
-- SOARES, J. L.; **DOS REIS, J. C.**; REIS, M. S. 2026. CausalKGAT: Enhancing GNN-based Recommenders with Causal Graphs. In 2nd Causal Neuro-symbolic Artificial Intelligence (Causal NeSy): Toward Agentic LLMs with Neuro-Symbolic and Graph Based Reasoning collocated with 23rd European Semantic Web Conference (ESWC’26), Dubrovnik, Croatia (to be published)
+- SOARES, J. L.; **DOS REIS, J. C.**; REIS, M. S. 2026. [CausalKGAT: Enhancing GNN-based Recommenders with Causal Graphs.](https://openreview.net/pdf?id=O8QpNpDR65) In Proceedings of the 2nd Causal Neuro-symbolic Artificial Intelligence (Causal NeSy): Toward Agentic LLMs with Neuro-Symbolic and Graph Based Reasoning collocated with 23rd European Semantic Web Conference (ESWC’26), Dubrovnik, Croatia
 
-- FERREIRA, M. A.; **DOS REIS, J. C.**; REIS, M. S. 2026. Causal-Constructed Similarity Graph Learning for Customer Churn Prediction. In 2nd Causal Neuro-symbolic Artificial Intelligence (Causal NeSy): Toward Agentic LLMs with Neuro-Symbolic and Graph Based Reasoning collocated with 23rd European Semantic Web Conference (ESWC’26), Dubrovnik, Croatia (to be published)
+- FERREIRA, M. A.; **DOS REIS, J. C.**; REIS, M. S. 2026. [CAUSE-GNN: Causal-Constructed Similarity Graph Learning for Customer Churn Prediction.](https://openreview.net/pdf?id=g1OEB8PgYJ) In Proceedings of the 2nd Causal Neuro-symbolic Artificial Intelligence (Causal NeSy): Toward Agentic LLMs with Neuro-Symbolic and Graph Based Reasoning collocated with 23rd European Semantic Web Conference (ESWC’26), Dubrovnik, Croatia
 
-- PERES, S. B. D.; **DOS REIS, J. C.** 2026. PENS4Kids: A Child-Oriented Instrument for
-Evaluating Player Experience of Need Satisfaction. In Proceedings of the 28th International Conference on Human-Computer Interaction (HCII’26). Montreal, Canadá. LNCS. (to be published)
+- PERES, S. B. D.; **DOS REIS, J. C.** 2026. [PENS4Kids: A Child-Oriented Instrument for
+Evaluating Player Experience of Need Satisfaction.](https://link.springer.com/chapter/10.1007/978-3-032-29653-5_2) In Proceedings of the 28th International Conference on Human-Computer Interaction (HCII’26). Montreal, Canadá. LNCS. 
 
 ### 2025
 
